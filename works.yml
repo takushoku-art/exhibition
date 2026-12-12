@@ -1,0 +1,81 @@
+# ==============================================
+#  展示会の情報と作品リスト
+#  このファイルを書きかえると、サイトの内容が変わります。
+#  「#」で始まる行はメモです（サイトには出ません）。
+# ==============================================
+
+exhibition:
+  title: 拓殖芸術展
+  year: 2026年度
+  schedule:
+    - 2月2日（火）　10:00〜18:00
+    - 2月3日（水）　10:00〜18:00
+    - 2月4日（木）　10:00〜18:00
+    - 2月5日（金）　10:00〜17:00
+  place: 八王子オクトーレ　第1・2ギャラリーホール
+  address: 〒192-0083 東京都八王子市旭町9-1
+  organizer:
+    name: 拓殖大学文化局連合局ACG
+    instagram: acg_takushoku
+  # 加盟団体
+  #   short: 切り替えボタンの名前（作品の group: にも同じものを書く）
+  #   instagram: @ を付けずにアカウント名を書く
+  #   この並び順が、サイトに表示される順番になります。
+  members:
+    - name: 写真研究会
+      short: 写真
+      instagram: takushokudaigaku_photoclub
+    - name: 美術研究会
+      short: 美術
+      instagram: takudai_biken
+    - name: 書道研究会
+      short: 書道
+      instagram: takushoku_shodo_2026
+  message: |
+    ご来場ありがとうございます。
+    作品番号を見ながら、展示と一緒にお楽しみください。
+
+# ---- 作品 ----
+# 1作品ぶんは「- no:」から次の「- no:」の手前までです。
+# 追加するときは、ひとつ丸ごとコピーして下に貼り、中身を書きかえてください。
+# group には「写真」「美術」「書道」のどれかを書きます（上の short と同じもの）。
+# image には images フォルダに入れた画像のファイル名を書きます。
+# 作品はどの順番で書いても、サイトでは団体ごとにまとめて表示されます。
+
+works:
+  - no: 1
+    group: 写真
+    image: images/sample1.svg
+    title: 夕暮れの通学路
+    author: 山田 花子
+    medium: 写真（デジタル）
+    description: |
+      毎日歩く通学路の、夕方5時ごろの景色を撮りました。
+      オレンジ色から紫に変わっていく空の色にこだわっています。
+
+  - no: 2
+    group: 美術
+    image: images/sample2.svg
+    title: 静物 ― 三つのりんご
+    author: 佐藤 太郎
+    medium: 油彩画
+    description: |
+      光の当たり方で、同じりんごでも色が全然ちがって見えることを表現しました。
+
+  - no: 3
+    group: 美術
+    image: images/sample3.svg
+    title: ねこのいる部屋
+    author: 鈴木 美咲
+    medium: デジタルイラスト
+    description: |
+      うちの猫がいちばんくつろいでいる、日当たりのいい窓辺を描きました。
+
+  - no: 4
+    group: 書道
+    image: images/sample4.svg
+    title: 一期一会
+    author: 高橋 健
+    medium: 半紙・墨
+    description: |
+      一度きりの出会いを大切にしたい、という気持ちを込めて書きました。

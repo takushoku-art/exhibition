@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>展示作品一覧</title>
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">EXHIBITION</p>
+    <h1 id="ex-title">読み込み中…</h1>
+    <p class="year" id="ex-year"></p>
+    <div class="info">
+      <dl id="ex-info"></dl>
+    </div>
+    <p class="message" id="ex-message"></p>
+    <p class="hint">作品の画像をタップすると、説明が見られます。</p>
+  </header>
+
+  <main>
+    <nav class="filters" id="filters" aria-label="団体で絞り込む"></nav>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="作品名・作者・番号で探す" aria-label="作品を検索">
+      <span id="count"></span>
+    </div>
+    <div id="works"></div>
+    <p class="empty" id="empty" hidden>見つかりませんでした。</p>
+  </main>
+
+  <dialog id="detail" aria-labelledby="d-title">
+    <button class="close" id="d-close" aria-label="閉じる">×</button>
+    <img id="d-img" alt="">
+    <div class="d-body">
+      <span class="no" id="d-no"></span>
+      <h2 id="d-title"></h2>
+      <p class="by" id="d-by"></p>
+      <p class="desc" id="d-desc"></p>
+      <div class="d-nav">
+        <button id="d-prev">‹ 前の作品</button>
+        <button id="d-next">次の作品 ›</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer>
+    <p id="footer-title"></p>
+  </footer>
+
+  <script src="vendor/js-yaml.min.js"></script>
+  <script src="app.js?v=5"></script>
+</body>
+</html>
