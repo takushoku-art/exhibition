@@ -1,3 +1,4 @@
+[hidden] { display: none !important; }
 :root {
   --bg: #faf8f4;
   --ink: #23201c;
@@ -171,3 +172,32 @@ footer { text-align: center; padding: 24px; color: var(--sub); font-size: 12px; 
 .group-ig { margin-left: auto; }
 .group-ig a { font-size: 13px; }
 .group-empty { color: var(--sub); font-size: 14px; margin: 0; }
+
+/* ---- 今回 / 過去 の切り替え ---- */
+.views {
+  display: flex; gap: 4px;
+  margin-bottom: 20px; padding: 4px;
+  background: var(--line); border-radius: 12px;
+  scroll-margin-top: 8px;
+}
+.view-tab {
+  flex: 1;
+  padding: 10px 12px; border: 0; border-radius: 9px;
+  background: transparent; color: var(--sub);
+  font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+}
+.view-tab[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+
+/* ---- お知らせ ---- */
+.notice {
+  margin-bottom: 20px; padding: 16px 18px;
+  border-radius: 12px; background: #fbeee7; border: 1px solid #f0d3c4;
+}
+.notice.past { background: var(--card); border-color: var(--line); }
+.notice-main { margin: 0; font-weight: 700; font-size: 15px; }
+.notice-sub { margin: 2px 0 0; color: var(--sub); font-size: 13px; }
+.notice-link {
+  margin-top: 6px; padding: 0; border: 0; background: none;
+  color: var(--accent); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
+}

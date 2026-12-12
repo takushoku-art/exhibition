@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>展示作品一覧</title>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <header class="hero">
@@ -19,6 +19,8 @@
   </header>
 
   <main>
+    <nav class="views" id="views" aria-label="今回と過去の展示を切り替える"></nav>
+    <div class="notice" id="notice" hidden></div>
     <nav class="filters" id="filters" aria-label="団体で絞り込む"></nav>
     <div class="toolbar">
       <input id="search" type="search" placeholder="作品名・作者・番号で探す" aria-label="作品を検索">
@@ -48,6 +50,6 @@
   </footer>
 
   <script src="vendor/js-yaml.min.js"></script>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

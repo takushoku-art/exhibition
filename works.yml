@@ -42,40 +42,22 @@ exhibition:
 # image には images フォルダに入れた画像のファイル名を書きます。
 # 作品はどの順番で書いても、サイトでは団体ごとにまとめて表示されます。
 
-works:
-  - no: 1
-    group: 写真
-    image: images/sample1.svg
-    title: 夕暮れの通学路
-    author: 山田 花子
-    medium: 写真（デジタル）
-    description: |
-      毎日歩く通学路の、夕方5時ごろの景色を撮りました。
-      オレンジ色から紫に変わっていく空の色にこだわっています。
+works: []
+# ↑ 作品がまだないので「[]」（空っぽ）になっています。
+#   1つめの作品を書くときは「works: []」を「works:」に書きかえて、
+#   その下に次のように書いてください。
+#
+#  - no: 1
+#    group: 写真
+#    image: images/work01.jpg
+#    title: 作品名
+#    author: 作者名
+#    medium: 画材など
+#    description: |
+#      作品の説明
 
-  - no: 2
-    group: 美術
-    image: images/sample2.svg
-    title: 静物 ― 三つのりんご
-    author: 佐藤 太郎
-    medium: 油彩画
-    description: |
-      光の当たり方で、同じりんごでも色が全然ちがって見えることを表現しました。
-
-  - no: 3
-    group: 美術
-    image: images/sample3.svg
-    title: ねこのいる部屋
-    author: 鈴木 美咲
-    medium: デジタルイラスト
-    description: |
-      うちの猫がいちばんくつろいでいる、日当たりのいい窓辺を描きました。
-
-  - no: 4
-    group: 書道
-    image: images/sample4.svg
-    title: 一期一会
-    author: 高橋 健
-    medium: 半紙・墨
-    description: |
-      一度きりの出会いを大切にしたい、という気持ちを込めて書きました。
+# ---- 過去の展示 ----
+# 過去の展示の作品は past フォルダに年度ごとのファイルで入れて、ここに並べます。
+# 上にあるものほど新しい展示として扱います。
+archives:
+  - past/2025.yml
