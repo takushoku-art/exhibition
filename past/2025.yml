@@ -20,41 +20,747 @@ members:
   - name: ディジタルコンテンツ研究愛好会
     short: ディジタル
 
-# ※ 下の4つは仮の作品です。本物の作品に書きかえてください。
+# 作品（もとは各団体の「拓殖芸術展作品リスト.xlsx」）
+# image がない作品は、サイトでは「NO IMAGE」のイラストが表示されます。
+# 項目: title 作品名 / reading 読み方 / author 作者 / instagram 作者のInstagram
+#       medium 画材・機材 / size サイズ / period 制作期間・撮影時期 / description 説明
+
 works:
   - no: 1
     group: 写真
-    image: images/sample1.svg
-    title: 夕暮れの通学路
-    author: 山田 花子
-    medium: 写真（デジタル）
-    description: |
-      毎日歩く通学路の、夕方5時ごろの景色を撮りました。
-      オレンジ色から紫に変わっていく空の色にこだわっています。
+    image: images/2025/photo-01.jpg
+    title: "犬"
+    author: "水口文葉"
 
   - no: 2
-    group: 美術
-    image: images/sample2.svg
-    title: 静物 ― 三つのりんご
-    author: 佐藤 太郎
-    medium: 油彩画
-    description: |
-      光の当たり方で、同じりんごでも色が全然ちがって見えることを表現しました。
+    group: 写真
+    image: images/2025/photo-02.jpg
+    title: "水面照らす紅と鳧"
+    author: "月田大地"
 
   - no: 3
-    group: 美術
-    image: images/sample3.svg
-    title: ねこのいる部屋
-    author: 鈴木 美咲
-    medium: デジタルイラスト
-    description: |
-      うちの猫がいちばんくつろいでいる、日当たりのいい窓辺を描きました。
+    group: 写真
+    image: images/2025/photo-03.jpg
+    title: "静が生み出す蒼"
+    author: "月田大地"
 
   - no: 4
-    group: 書道
-    image: images/sample4.svg
-    title: 一期一会
-    author: 高橋 健
-    medium: 半紙・墨
+    group: 写真
+    image: images/2025/photo-04.jpg
+    title: "波動呼ぶ江之島"
+    author: "月田大地"
+
+  - no: 5
+    group: 写真
+    image: images/2025/photo-05.jpg
+    author: "水口文葉"
+
+  - no: 6
+    group: 写真
+    image: images/2025/photo-06.jpg
+    author: "小太刀悠生"
+    medium: "LUMIX G100D"
+
+  - no: 7
+    group: 写真
+    image: images/2025/photo-07.jpg
+    author: "小太刀悠生"
+
+  - no: 8
+    group: 写真
+    image: images/2025/photo-08.jpg
+    author: "小太刀悠生"
+
+  - no: 9
+    group: 写真
+    image: images/2025/photo-09.jpg
+    author: "小太刀悠生"
+
+  - no: 10
+    group: 写真
+    image: images/2025/photo-10.jpg
+    author: "小太刀悠生"
+
+  - no: 11
+    group: 写真
+    image: images/2025/photo-11.jpg
+    author: "小太刀悠生"
+
+  - no: 12
+    group: 写真
+    image: images/2025/photo-12.jpg
+    author: "小太刀悠生"
+
+  - no: 13
+    group: 写真
+    image: images/2025/photo-13.jpg
+    author: "小太刀悠生"
+
+  - no: 14
+    group: 写真
+    image: images/2025/photo-14.jpg
+    author: "小太刀悠生"
+
+  - no: 15
+    group: 写真
+    image: images/2025/photo-15.jpg
+    author: "小太刀悠生"
+
+  - no: 16
+    group: 写真
+    image: images/2025/photo-16.jpg
+    author: "小太刀悠生"
+
+  - no: 17
+    group: 写真
+    image: images/2025/photo-17.jpg
+    author: "鍵本光汰朗"
+
+  - no: 18
+    group: 写真
+    image: images/2025/photo-18.jpg
+    author: "小島凛"
+
+  - no: 19
+    group: 写真
+    image: images/2025/photo-19.jpg
+    author: "藤田智寛"
+
+  - no: 20
+    group: 写真
+    image: images/2025/photo-20.jpg
+    author: "トマトみかん"
+
+  - no: 21
+    group: 写真
+    image: images/2025/photo-21.jpg
+    author: "小太刀悠生"
+
+  - no: 22
+    group: 写真
+    image: images/2025/photo-22.jpg
+    author: "小太刀悠生"
+
+  - no: 23
+    group: 写真
+    image: images/2025/photo-23.jpg
+    author: "小太刀悠生"
+
+  - no: 24
+    group: 写真
+    image: images/2025/photo-24.jpg
+    author: "小太刀悠生"
+
+  - no: 25
+    group: 写真
+    image: images/2025/photo-25.jpg
+    author: "トマトみかん"
+
+  - no: 26
+    group: 美術
+    title: "といかけるいと"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "スクエアペーパー、糸、てぐす、その他"
+    size: "空間展示"
+    period: "2026.2"
+
+  - no: 27
+    group: 美術
+    title: "逃避行"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "アクリルガッシュ"
+    size: "S50号"
+    period: "2023.3〜2026.2"
+
+  - no: 28
+    group: 美術
+    image: images/2025/art-03.jpg
+    author: "森脇一磨"
+    medium: "萩焼"
+    period: "1日"
+
+  - no: 29
+    group: 美術
+    title: "トリケラトプスのプーちゃん"
+    author: "関田"
+    instagram: "nacosu4869"
+    medium: "毛糸、綿、ボタン、根性"
+    period: "3ヶ月"
     description: |
-      一度きりの出会いを大切にしたい、という気持ちを込めて書きました。
+      思ったよりも大きく育ったのでよかった？
+
+  - no: 30
+    group: 美術
+    title: "花束"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "毛糸"
+    period: "３ヶ月"
+
+  - no: 31
+    group: 美術
+    image: images/2025/art-06.jpg
+    title: "カメリオン"
+    author: "伊藤"
+    medium: "キャンバス、アクリル絵の具"
+    size: "F20"
+    period: "2025年10月"
+
+  - no: 32
+    group: 美術
+    image: images/2025/art-07.jpg
+    author: "伊藤あき実"
+    size: "F20"
+
+  - no: 33
+    group: 美術
+    title: "人魚の涙"
+    author: "長谷川大輝"
+    medium: "木製パネル、ケント紙、水性インクペン"
+    size: "A2"
+
+  - no: 34
+    group: 美術
+    title: "休息"
+    author: "岡田龍征"
+    description: |
+      激しい色彩のノイズの中で、唯一静止している「木」と「人」。周囲の世界がどれほど鮮やかに、あるいは騒がしく動いていても、そこだけは時間が止まったような静謐さが漂っています。動と静のバランスが、見る者の心に深い落ち着きを与えます。
+
+  - no: 35
+    group: 美術
+    title: "killing smoking"
+    author: "小森武尊"
+    medium: "油絵"
+    size: "丸型20cm"
+
+  - no: 36
+    group: 美術
+    title: "猫"
+    author: "長沼健太"
+    medium: "油絵"
+    size: "F15号"
+    period: "半年"
+
+  - no: 37
+    group: 美術
+    title: "memorable"
+    author: "西澤律"
+    medium: "アクリル絵の具"
+    size: "P10 ×2"
+    period: "2週間"
+
+  - no: 38
+    group: 美術
+    title: "しかく"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "アクリルガッシュ"
+    size: "S50号"
+    period: "2025.2〜2025.12"
+    description: |
+      ターナーアワード2025入選作品 「しかく」があったりなかったりします。
+
+  - no: 39
+    group: 美術
+    title: "海の月"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "油彩"
+    size: "F15号"
+    period: "2025.10〜2026.2"
+
+  - no: 40
+    group: 美術
+    title: "抵抗"
+    author: "関田唯那"
+    instagram: "nacosu4869"
+    medium: "アクリル絵の具"
+    size: "F20"
+    period: "2024年11月〜2025年2月"
+    description: |
+      当時の心情
+
+  - no: 41
+    group: 美術
+    image: images/2025/art-16.jpg
+    title: "café de flore"
+    author: "小森武尊"
+    medium: "油絵"
+    size: "F6"
+
+  - no: 42
+    group: 美術
+    title: "月は見るまで"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "Procreate"
+    period: "2026.2"
+
+  - no: 43
+    group: 美術
+    image: images/2025/art-18.jpg
+    title: "顕在"
+    author: "登川葉月"
+    medium: "油絵具、スプレー"
+    size: "F15号"
+    description: |
+      外側に出した感情を示した作品。
+      青い空間に金と銀を映し出すことで、曖昧だった気配が周囲と関係を持ち、次第に輪郭を得ていく。
+      心の奥にあったものが、視覚的な存在として現れていくことを表している。
+
+  - no: 44
+    group: 美術
+    image: images/2025/art-19.jpg
+    title: "潜在"
+    author: "登川葉月"
+    medium: "画用紙、スプレー"
+    size: "額縁A2"
+    description: |
+      内側に留まる感情を示した作品。
+      黒い切り絵として形を取り出すことで、まだ外の世界に現れていない気配を表す。
+      心の深いところで静かにあり続けていることを表している。
+
+  - no: 45
+    group: 美術
+    image: images/2025/art-20.jpg
+    title: "ピクセルパーツ"
+    author: "登川葉月"
+    instagram: "mayuki8713"
+    size: "10mm程度"
+    description: |
+      2層版をレーザー加工したネイルパーツで、細かいドット絵が特徴的です。ラフォーレ原宿で販売してました。
+
+  - no: 46
+    group: 美術
+    title: "鏡餅チンチラ"
+    author: "登川葉月"
+    medium: "アクリル絵の具"
+    size: "150mm×150mm"
+    description: |
+      おばあちゃんチンチラ。ただそこにいるだけで、拝みたくなる。
+
+  - no: 47
+    group: 美術
+    title: "夢現"
+    author: "登川"
+    medium: "アクリル"
+    size: "スクエア240mm×240mm"
+    description: |
+      オレンジをテーマに、愛犬が幸せそうに寝ているところを描きました。
+
+  - no: 48
+    group: 美術
+    title: "鏡の池"
+    author: "関田"
+    instagram: "nacosu4869"
+    medium: "油絵、10円玉"
+    size: "F20"
+    period: "1週間"
+    description: |
+      朝ドラ「ばけばけ」でも登場した島根県、八重垣神社の鏡の池。紙を浮かべ、10円玉をそっとのせて待つ占いが綺麗だったので描いた。また行きたい。
+
+  - no: 49
+    group: 美術
+    author: "関田"
+
+  - no: 50
+    group: 美術
+    image: images/2025/art-25.jpg
+    title: "大波の挑戦者"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2025年8月"
+
+  - no: 51
+    group: 美術
+    image: images/2025/art-26.jpg
+    title: "夕陽に染まる街"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2025年7月"
+
+  - no: 52
+    group: 美術
+    image: images/2025/art-27.jpg
+    title: "街"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F6"
+    period: "2025年10月"
+
+  - no: 53
+    group: 美術
+    image: images/2025/art-28.jpg
+    title: "Round Midnight"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2026.1"
+
+  - no: 54
+    group: 美術
+    image: images/2025/art-29.jpg
+    title: "雨に溶ける街"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2025年3月"
+
+  - no: 55
+    group: 美術
+    image: images/2025/art-30.jpg
+    title: "鹿"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2025年10月"
+
+  - no: 56
+    group: 美術
+    image: images/2025/art-31.jpg
+    title: "Blue in green"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2026.1"
+
+  - no: 57
+    group: 美術
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+
+  - no: 58
+    group: 美術
+    image: images/2025/art-33.jpg
+    title: "枯葉"
+    author: "中島響基"
+    instagram: "hibiki_art1113"
+    medium: "アクリル絵の具"
+    size: "F3"
+    period: "2025年10月"
+
+  - no: 59
+    group: 美術
+    title: "無い面影"
+    author: "矢作咲有"
+    medium: "油絵の具"
+    size: "F3号"
+    period: "半年"
+
+  - no: 60
+    group: 美術
+    image: images/2025/art-35.jpg
+    title: "馬鹿"
+    author: "白石湧雅"
+    instagram: "mememe_mememe_mememe_mememe"
+    medium: "アクリルガッシュ"
+    period: "6日"
+
+  - no: 61
+    group: 美術
+    author: "柴本竜弥"
+
+  - no: 62
+    group: 美術
+    image: images/2025/art-37.jpg
+    title: "一対の記憶"
+    author: "坂入健太"
+    medium: "油絵の具"
+    size: "F0"
+    period: "2ヶ月"
+
+  - no: 63
+    group: 美術
+    image: images/2025/art-38.jpg
+    title: "過去"
+    author: "矢作咲有"
+    medium: "油絵の具"
+    size: "F6号"
+    period: "1年"
+
+  - no: 64
+    group: 美術
+    title: "海月"
+    author: "伊與部利恵"
+    medium: "水彩"
+    size: "F3"
+    period: "2026.2"
+
+  - no: 65
+    group: 美術
+    author: "齋藤舞花"
+    size: "円形キャンバス"
+
+  - no: 66
+    group: 美術
+    image: images/2025/art-41.jpg
+    title: "自画像"
+    author: "藤田真大"
+    instagram: "fujitamahiro"
+    medium: "版画紙、水溶性版画絵の具"
+    size: "A4"
+    period: "1日"
+    description: |
+      本作は、レーザー加工機による彫刻を版木として使用した、現代的な木版画。
+      光の熱量で表面を焦がし、階調をつくり、デジタル画像を物質へと変換する。
+
+  - no: 67
+    group: 美術
+    image: images/2025/art-42.jpg
+    title: "七変化"
+    author: "安永美礼"
+    medium: "クレパス、アクリル絵の具、POSCA、ニス、ラメ"
+    size: "スクエア24cm×24cm"
+    description: |
+      七変化させて生きている。全ての面が輝いて美しく、溶け合った同時成立として捉える作品。
+
+  - no: 68
+    group: 美術
+    image: images/2025/art-43.jpg
+    title: "雲毛の少年"
+    author: "安永美礼"
+    medium: "POSCA、アクリル絵の具、ニス"
+    size: "スクエア26cm×26cm"
+    description: |
+      ふんわりと雲のような髪の毛の少年。中性的な人の魅力をポップに伝える作品。
+
+  - no: 69
+    group: 美術
+    image: images/2025/art-44.jpg
+    title: "たりない"
+    author: "安永美礼"
+    medium: "POSCA"
+    size: "スクエア15cm×15cm"
+
+  - no: 70
+    group: 美術
+    image: images/2025/art-45.jpg
+    title: "しおれたはな"
+    author: "安永美礼"
+    medium: "水彩色鉛筆"
+    size: "18cm×24cm"
+
+  - no: 71
+    group: 美術
+    image: images/2025/art-46.jpg
+    title: "あいをこめて"
+    author: "安永美礼"
+    medium: "水彩色鉛筆"
+    size: "18cm×24cm"
+
+  - no: 72
+    group: 美術
+    image: images/2025/art-47.jpg
+    title: "かくしきれない"
+    author: "安永美礼"
+    medium: "水彩色鉛筆"
+    size: "L判"
+
+  - no: 73
+    group: 美術
+    image: images/2025/art-48.jpg
+    title: "猫の欠伸"
+    author: "安永美礼"
+    medium: "アクリル絵の具、ニス、ラメ"
+    size: "B2"
+    description: |
+      ネコのあくびは苺に見える。
+
+  - no: 74
+    group: 美術
+    image: images/2025/art-49.jpg
+    title: "鼬の欠伸"
+    author: "安永美礼"
+    medium: "アクリル絵の具、ニス、ラメ"
+    size: "スクエア18cm×18cm"
+    description: |
+      イタチのあくびは桜ん坊に見える。よく見るとヨダレが見えるかも。
+
+  - no: 75
+    group: 美術
+    image: images/2025/art-50.jpg
+    title: "兎の欠伸"
+    author: "安永美礼"
+    medium: "アクリル絵の具、ニス、ラメ"
+    size: "スクエア18cm×18cm（額に入れてA4）"
+    description: |
+      ウサギのあくびは無花果に見える。よく見るとヨダレが見えるかも。
+
+  - no: 76
+    group: 美術
+    image: images/2025/art-51.jpg
+    title: "オオモモアケ"
+    author: "匿名"
+    medium: "CLIP STUDIO PAINT ・VScode"
+    period: "3ヶ月"
+
+  - no: 77
+    group: 美術
+    image: images/2025/art-52.jpg
+    title: "美研"
+    author: "美術研究会"
+    instagram: "takudai_biken"
+    medium: "Adobe Illustrator レーザー加工機"
+
+  - no: 78
+    group: 美術
+    image: images/2025/art-53.jpg
+    title: "11番"
+    author: "廣瀬煌"
+    medium: "アクリルスプレー、アクリル絵の具、ポーリングメディウム"
+    size: "F8"
+    period: "6時間"
+    description: |
+      解釈は自由です
+
+  - no: 79
+    group: 美術
+    author: "白石"
+
+  - no: 80
+    group: 美術
+    title: "煌めきの種類"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "Procreate"
+    period: "2026.2"
+
+  - no: 81
+    group: 美術
+    title: "歪"
+    author: "馬上翔"
+    instagram: "uma__0716"
+    medium: "アクリルガッシュ"
+    size: "楕円形キャンバス"
+    period: "2026.2"
+    description: |
+      歪みを愛する
+
+  - no: 82
+    group: 美術
+    image: images/2025/art-57.jpg
+    title: "シャチ"
+    author: "中石涼"
+    medium: "クロスボア"
+    size: "20cm"
+    period: "1日"
+
+  - no: 83
+    group: 書道
+    image: images/2025/shodo-01.jpg
+    title: "聰譽"
+    reading: "そうよ"
+    author: "浅野創"
+    instagram: "sou_asano_9_"
+    description: |
+      囱＝窓や煙突（煙出し）、空気の通り道
+      耳＝「聴く」「聞く」「才知(賢さ)」「理解」など、耳や聴覚、知覚に関係する意味を持つ漢字
+      心＝心
+      現代では傾聴が大事で、その心を持って窓を開けるように自分の世界を広げようと言う意味が部首から読み取れる
+      與＝「あたえる（与える）」「くみする（仲間になる、味方する）」「あずかる（関与する）」
+      言＝言うこと、言葉、語に関するもの
+      いい言葉を持って仲間になることも大事と言うことが部首から読み取れる。
+      これは現代で重要視されるコミュニケーション能力に当てはまる
+      また二つの文字は総合的な意味は思考がすばやく、理解力や判断力が高くしていき、名誉ある存在へとなろうという意味が込められた造語です。
+
+  - no: 84
+    group: 書道
+    image: images/2025/shodo-02.jpg
+    title: "テスト勉強"
+    author: "鈴木陽菜子"
+    description: |
+      私がよく経験したテスト勉強あるあるを書きました。共感できない人はいい子。共感できる人は仲良くしよう。本当に。
+
+  - no: 85
+    group: 書道
+    image: images/2025/shodo-03.jpg
+    title: "月島"
+    reading: "つきしま"
+    author: "鈴木陽菜子"
+    description: |
+      サークルの人ともんじゃを食べに行ったのが楽しかったので書きました。
+
+  - no: 86
+    group: 書道
+    image: images/2025/shodo-04.jpg
+    title: "春の河（詩集『雲』より）"
+    reading: "はるのかわ"
+    author: "佐伯あおい"
+    description: |
+      川の流れを、季節の移ろいや人間の感情の揺れを重ねて描いた、繊細で美しい作品です。
+
+  - no: 87
+    group: 書道
+    image: images/2025/shodo-05.jpg
+    title: "冬日"
+    reading: "ふゆび"
+    author: "佐伯あおい"
+    description: |
+      冬の冷たい空気や静かな情景を通して、孤独と純粋な感情を丁寧に描いた作品です。
+
+  - no: 88
+    group: 書道
+    image: images/2025/shodo-06.jpg
+    title: "雲影水声"
+    reading: "うんえいすいせい"
+    author: "佐伯あおい"
+    description: |
+      雲の影が揺れ、水の音が聞こえる――静かで幻想的な自然の風景を表現しています。
+
+  - no: 89
+    group: 書道
+    image: images/2025/shodo-07.jpg
+    title: "雪月花"
+    reading: "せつげつか"
+    author: "露木香蓮"
+    description: |
+      寒い季節の中、凛としている冬の姿に、前向きな強さを感じて書きました。
+
+  - no: 90
+    group: 書道
+    image: images/2025/shodo-08.jpg
+    title: "黒椿"
+    reading: "くろつばき"
+    author: "露木香蓮"
+    description: |
+      黒椿は椿の品種の一つで、三月頃に咲く花です。黒に近い深い赤色には、派手さはなくても静かな強さと気品があります。その落ち着いた美しさが、内面を表現する書道に合うと感じ、黒椿を書きました。
+
+  - no: 91
+    group: 書道
+    image: images/2025/shodo-09.jpg
+    title: "馬（うま）くいく"
+    author: "占部桃香"
+    description: |
+      今年の干支である『馬』をかけて、今年もうまくいく年になりますように、という思いで書きました。 いい一年になりますように。
+
+  - no: 92
+    group: 書道
+    image: images/2025/shodo-10.jpg
+    title: "翡翠"
+    reading: "ひすい"
+    author: "占部桃香"
+    description: |
+      「長寿、繁栄、安定、幸福」の象徴であり、強力な「護符、魔除け」の力を持つ石
+
+  - no: 93
+    group: 書道
+    image: images/2025/shodo-11.jpg
+    title: "百人一首"
+    reading: "きりぎりす 鳴くや霜夜のさむしろに衣片しきひとりかも寝む"
+    author: "占部桃香"
+    description: |
+      こおろぎが鳴いている霜の降るこんな寒い夜に、冷たい敷物に衣の袖を片方敷いてひとり寝をするのかなあ、さてもわびしいことだ。「きりぎりす」は今の「こおろぎ」のことをいう。本来は秋の歌であるが、恋歌の情趣が感じられる。
+

@@ -87,6 +87,7 @@
   // ==============================================
   const list = $('works');
   const dlg = $('detail');
+  const NOIMAGE = 'images/noimage.svg';   // 写真がない作品に出すイラスト
 
   // 団体の一覧を作る（members の short がボタンの名前になる）
   function makeGroups(members, items) {
@@ -252,18 +253,12 @@
 
     const thumb = document.createElement('span');
     thumb.className = 'thumb';
-    if (w.image) {
-      const img = document.createElement('img');
-      img.src = w.image;
-      img.alt = w.title || '';
-      img.loading = 'lazy';
-      thumb.appendChild(img);
-    } else {
-      const ph = document.createElement('span');
-      ph.className = 'noimg';
-      ph.textContent = '画像なし';
-      thumb.appendChild(ph);
-    }
+    const img = document.createElement('img');
+    img.src = w.image || NOIMAGE;
+    img.alt = w.image ? (w.title || '') : '写真なし';
+    img.loading = 'lazy';
+    img.onerror = () => { if (!img.src.endsWith(NOIMAGE)) img.src = NOIMAGE; };
+    thumb.appendChild(img);
     const no = document.createElement('span');
     no.className = 'badge';
     no.textContent = w.no ?? '-';
@@ -343,11 +338,29 @@
   function open(i) {
     current = i;
     const w = shown[i];
-    $('d-img').hidden = !w.image;
-    if (w.image) { $('d-img').src = w.image; $('d-img').alt = w.title || ''; }
+    $('d-img').hidden = false;
+    $('d-img').src = w.image || NOIMAGE;
+    $('d-img').alt = w.image ? (w.title || '') : '写真なし';
     $('d-no').textContent = (view.current ? '' : (view.title || view.label) + '　') + 'No. ' + (w.no ?? '-');
     $('d-title').textContent = w.title || '（無題）';
-    $('d-by').textContent = [w.author, w.medium].filter(Boolean).join('　|　');
+    $('d-reading').textContent = w.reading || '';
+    $('d-reading').hidden = !w.reading;
+    const by = $('d-by');
+    by.innerHTML = '';
+    if (w.author) by.append(w.author);
+    if (w.instagram) {
+      const id = String(w.instagram).replace(/^@/, '');
+      const a = document.createElement('a');
+      a.href = 'https://www.instagram.com/' + encodeURIComponent(id) + '/';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.className = 'd-ig';
+      a.textContent = '@' + id;
+      by.append(a);
+    }
+    const spec = [w.medium, w.size, w.period].filter(Boolean).map(String);
+    $('d-spec').textContent = spec.join('　/　');
+    $('d-spec').hidden = spec.length === 0;
     $('d-desc').textContent = (w.description || '').trim();
     $('d-prev').disabled = i <= 0;
     $('d-next').disabled = i >= shown.length - 1;

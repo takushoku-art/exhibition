@@ -122,7 +122,12 @@ dialog h2 {
   font-family: "Hiragino Mincho ProN", "Noto Serif JP", serif;
   font-size: 24px; line-height: 1.4;
 }
-.by { margin: 0 0 14px; color: var(--sub); font-size: 13px; }
+.reading { margin: 0 0 4px; color: var(--sub); font-size: 13px; }
+.by { margin: 0; color: var(--sub); font-size: 13px; display: flex; gap: 10px; flex-wrap: wrap; align-items: baseline; }
+.d-ig { color: var(--accent); text-decoration: none; }
+.d-ig:hover { text-decoration: underline; }
+.spec { margin: 4px 0 0; color: var(--sub); font-size: 12px; }
+dialog .desc { margin-top: 14px; }
 .desc { margin: 0; white-space: pre-line; font-size: 15px; }
 .d-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 24px; }
 .d-nav button {
